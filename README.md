@@ -17,8 +17,35 @@ zero-dependency.
 
 ## Install
 
+Direct from GitHub (works right now, no registry publish needed):
+
+```bash
+npm install github:Its2Pawan/rate-limit-kit
+```
+
+Pin a tag or commit for reproducible installs, e.g.
+`npm install github:Its2Pawan/rate-limit-kit#v0.1.0`.
+
+From npm (after the first tagged release is published — see
+[`docs/PUBLISHING.md`](./docs/PUBLISHING.md)):
+
 ```bash
 npm install rate-limit-kit
+```
+
+From GitHub Packages (`@its2pawan/rate-limit-kit`): add an `.npmrc` next to
+your `package.json` — GitHub Packages requires authentication even for
+public packages, so use a GitHub personal access token with the
+`read:packages` scope, supplied via an environment variable (never commit
+the token):
+
+```ini
+@its2pawan:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
+```
+
+```bash
+NODE_AUTH_TOKEN=<your-github-token> npm install @its2pawan/rate-limit-kit
 ```
 
 ESM and CommonJS both work, and TypeScript types are included:
