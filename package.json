@@ -1,0 +1,33 @@
+{
+  "name": "rate-limit-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency rate limiting for Node.js: token bucket, fixed window and sliding window, with Express middleware, Fastify plugin/hook and plain http adapters.",
+  "keywords": ["rate-limit", "rate-limiter", "ratelimit", "throttle", "token-bucket", "fixed-window", "sliding-window", "express", "fastify", "middleware", "429", "api", "nodejs", "zero-dependency"],
+  "author": "Pawan Kumar (Its2Pawan)",
+  "license": "MIT",
+  "homepage": "https://github.com/Its2Pawan/rate-limit-kit#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Its2Pawan/rate-limit-kit.git" },
+  "bugs": { "url": "https://github.com/Its2Pawan/rate-limit-kit/issues" },
+  "engines": { "node": ">=18" },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs",
+      "default": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "index.d.ts", "README.md", "LICENSE", "examples"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/plain-http.mjs",
+    "example:express": "node examples/express.mjs",
+    "example:fastify": "node examples/fastify.mjs"
+  },
+  "dependencies": {},
+  "sideEffects": false
+}
